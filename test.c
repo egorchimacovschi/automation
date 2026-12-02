@@ -1,7 +1,7 @@
 #include <stdio.h>
 
-int main() {
-  printf("Uite, compilez\n");
+int main(void) {
+  printf("Hello from inside the container!\n");
 
   return 0;
 }
